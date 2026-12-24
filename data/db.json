@@ -70,7 +70,7 @@
       "unit": "jar",
       "hsn": "0405",
       "price": 450,
-      "stock": 1,
+      "stock": 18,
       "reserved": 0,
       "reorderLevel": 5
     },
@@ -118,7 +118,7 @@
       "unit": "block",
       "hsn": "1701",
       "price": 85,
-      "stock": 0,
+      "stock": 15,
       "reserved": 0,
       "reorderLevel": 15
     },
@@ -130,7 +130,7 @@
       "unit": "pkt",
       "hsn": "0904",
       "price": 220,
-      "stock": 4,
+      "stock": 17,
       "reserved": 3,
       "reorderLevel": 10
     },
