@@ -1,0 +1,14 @@
+{
+  "project": "ShopLedger",
+  "created_at_utc": "2026-12-24T17:28:40.6886374Z",
+  "conversation_scope": "Visible current conversation only",
+  "model_label": "Codex, based on GPT-6 (session-provided label)",
+  "per_message_timestamps": "Unavailable in this interface",
+  "token_counts": "Unavailable in this interface",
+  "reasoning_effort_telemetry": "Unavailable in this interface",
+  "capabilities_used": ["Read project files", "Edit files", "Run node --test", "Create temporary copy", "Install npm dependencies in copy", "Run local HTTP verification", "Check SHA-256 checksum"],
+  "protected_files": {"data/db.json_sha256": "5EB8A81A552CA87E4D0A1A5C78AE0312AF93E45CB70F490470A761460C141B09", "package-lock.json": "absent"},
+  "final_test_result": "19 passed, 0 failed",
+  "pre_fix_regression_tests": "2 failed as expected",
+  "limitations": ["No account-wide or other-chat history", "Exact per-message times, token counts, and effort telemetry unavailable", "No hidden reasoning included"]
+}
